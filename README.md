@@ -23,3 +23,6 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly (Google Colab)
 
 ## Recommendations
 Deposits for long-lead bookings, stricter terms for Online TA bookings, seasonal pricing, encouraging special requests, and loyalty perks for repeated guests.
+
+[Hotel_Booking_Analysis.ipynb](https://github.com/user-attachments/files/37052296/Hotel_Booking_Analysis.ipynb)
+
